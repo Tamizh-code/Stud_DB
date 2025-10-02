@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="regs.css">
+    <link rel="icon" href="images/everes.png" type="image/x-icon">
+    <title>Event Registration</title>
+</head>
+<body>
+    <div>
+        <form action="http://localhost:8080/myproject/sessionservlet1" method="Post">
+            <fieldset>
+                <h2 align="center">EVENT REGISTRATION</h2>
+                <label>Name*</label><br>
+                <input type="text" name="uname" required><br>
+                <label >Department*</label><br>
+                <input type="text" name="dept" required><br>
+                <label >College*</label><br>
+                <input type="text" name="coll" required><br>
+                <label >Gender*</label><br>
+                <select name="gend" required><br>
+                    <option> </option>
+                    <option value="male">male</option>
+                    <option value="female">female</option>
+                    <option value="custom">custom</option>
+                </select><br>
+                <label >Email*</label><br>
+                <input type="email" name="mail" required><br>
+                <label>Phonenumber/Whatsapp*</label><br>
+                <input type="number" name="num" required><br>
+                <input type="submit" name="Register" id="sun" style="margin-left: 70%; ">
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+fieldset{
+    margin: 5% 20%;
+    padding: 30px 30px;
+    border-radius: 15px;
+    background-color: ivory;
+}
+h3{
+    font-size: 30px;
+    color: olive;
+    margin-bottom: 6%
+}
+label{
+    font-size: 20px;
+    color: darkslategray;
+    margin-left: 25%;
+}
+input{
+    font-size: 15px;
+    color: black;
+    margin-bottom: 30px;
+    margin-left: 25%;
+    margin-top: 3%;
+    padding: 20px 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+.in{
+   font-size: 20px;
+    color: black;
+    margin-bottom: 10px;
+    padding: 15px 15px;
+    margin-left: 70%;
+    width: 100px;
+    background-color: #4CAF50;
+}
+.in:hover{
+    cursor: pointer;
+    font-size: 15px;
+    font-style: italic;
+    padding: 10px 10px;
+    box-shadow: 5px 5px 10px rgba(135, 206, 235, 0.5);
+}
+body{
+    background-image: url("images/Untitled design.png");
+    background-size: 100% 100%; 
+}
+.ll{
+    background-color: buttonhighlight;
+    color: black;
+    margin-left: 70%;
+}
